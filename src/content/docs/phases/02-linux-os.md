@@ -1,26 +1,30 @@
 ---
 title: "Phase 2: Linux and OS internals"
-description: "Processes, concurrency, filesystems, xv6, the Linux kernel and its plumbing: OSTEP, TLPI, MIT 6.1810."
+description: "Processes, concurrency, filesystems, xv6, the Linux kernel and its plumbing: OSTEP, CS:APP, MIT 6.1810."
 sidebar:
   order: 2
 ---
 
 **13 weeks · ~78 h · months 3–6**
 
+**Spine:** [***Operating Systems: Three Easy Pieces***](https://pages.cs.wisc.edu/~remzi/OSTEP/) (OSTEP), with CS:APP ch. 8, 10 and 12 alongside.
+
+**Code:** a shell, a parallel zip tool, xv6 kernel labs, and Linux kernel modules.
+
 Covers: processes, signals, scheduling, virtual memory from the OS side, threads and synchronisation, filesystems and crash consistency, system calls, kernel modules, boot, systemd, performance tools.
 
 | Weeks | Resource | Use | ~h |
 |---|---|---|---|
 | 1 | ★ [**OSTEP**](https://pages.cs.wisc.edu/~remzi/OSTEP/) | Ch. 4–6 (the process, the process API, limited direct execution). | 3 |
-| 1 | **CS:APP** ch. 8 and lectures | Exceptional control flow: processes and signals. | 4 |
+| 1 | ★ **CS:APP** ch. 8 and lectures | Exceptional control flow: processes and signals. | 4 |
 | 2–3 | **Project:** CS:APP **Shell Lab** *or* [OSTEP projects: processes-shell](https://github.com/remzi-arpacidusseau/ostep-projects/tree/master/processes-shell) (`wish`) | `wish` has a test suite; Shell Lab focuses more on job control and signals. | 10 |
 | 2–3 | **TLPI** | Reference while building: ch. 20–22 (signals), 24–28 (process creation, exec, wait), 34 (process groups and job control), 44 (pipes). | 2 |
-| 4 | **OSTEP** | Ch. 7–9 (scheduling); ch. 13–23 (memory virtualization), skimming what CS:APP ch. 9 already covered. | 6 |
-| 5–6 | **OSTEP** | Ch. 26–33 (concurrency). | 5 |
-| 5–6 | **CS:APP** ch. 12 and lectures | Concurrent programming. | 3 |
+| 4 | ★ **OSTEP** | Ch. 7–9 (scheduling); ch. 13–23 (memory virtualization), skimming what CS:APP ch. 9 already covered. | 6 |
+| 5–6 | ★ **OSTEP** | Ch. 26–33 (concurrency). | 5 |
+| 5–6 | ★ **CS:APP** ch. 12 and lectures | Concurrent programming. | 3 |
 | 5–6 | **Project:** [OSTEP projects: concurrency-pzip](https://github.com/remzi-arpacidusseau/ostep-projects/tree/master/concurrency-pzip) | Parallel zip with pthreads. | 6 |
-| 7–8 | **OSTEP** | Ch. 36–37 and 39–42 (I/O devices, disks, files and directories, FS implementation, FFS, crash consistency). | 6 |
-| 7–8 | **CS:APP** ch. 10, **TLPI** ch. 4–5, 13–15, 18 | System-level I/O; file I/O, buffering, file systems, file attributes, directories. | 4 |
+| 7–8 | ★ **OSTEP** | Ch. 36–37 and 39–42 (I/O devices, disks, files and directories, FS implementation, FFS, crash consistency). | 6 |
+| 7–8 | ★ **CS:APP** ch. 10; **TLPI** ch. 4–5, 13–15, 18 as reference | System-level I/O; file I/O, buffering, file systems, file attributes, directories. | 4 |
 | 9–10 | [**MIT 6.1810**](https://pdos.csail.mit.edu/6.1810/) | The xv6 book ch. 1–4 (interfaces, organization, page tables, traps and system calls), with the matching lectures. | 6 |
 | 9–10 | **Project:** MIT 6.1810 labs | **Xv6 and Unix utilities**, **System calls**. | 8 |
 | 11 | [How to quickly build a trimmed Linux kernel](https://docs.kernel.org/admin-guide/quickly-build-trimmed-linux.html) (kernel docs); [KernelNewbies: KernelBuild](https://kernelnewbies.org/KernelBuild) | Build and boot your own kernel. | 2 |

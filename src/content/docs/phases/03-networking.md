@@ -1,6 +1,6 @@
 ---
 title: "Phase 3: Networking"
-description: "Kurose & Ross plus its lectures, read top-down, with C projects: a web server, an event-loop server, container networking by hand, and a TCP/IP stack."
+description: "Kurose & Ross plus its lectures, read top-down, with mostly-C projects: a web server, an event-loop server, container networking by hand, and a TCP/IP stack."
 sidebar:
   order: 3
 ---

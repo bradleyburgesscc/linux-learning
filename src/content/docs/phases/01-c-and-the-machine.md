@@ -7,6 +7,10 @@ sidebar:
 
 **13 weeks · ~78 h · months 0–3**
 
+**Spine:** Beej's C guide to get started, then ***Computer Systems: A Programmer's Perspective*** (CS:APP), 3e, with the CMU 15-213 lectures.
+
+**Code:** OSTEP's command-line utilities, a text editor, and your own memory allocator.
+
 Covers: C, data representation, x86-64 assembly, linking, the memory hierarchy, virtual memory, dynamic allocation.
 
 :::note[CS:APP edition]
@@ -20,8 +24,8 @@ The **Global Edition** is fine. Its practice and homework problems were rewritte
 | 3–4 | ★ **CS:APP** ch. 1–2 and the matching 15-213 lectures | A tour of the system; data representation: integers, two's complement, floating point. | 7 |
 | 3–7 | **Project:** [Build Your Own Text Editor](https://viewsourcecode.org/snaptoken/kilo/) | The whole tutorial: a small text editor in C (based on antirez's kilo), covering terminal raw mode, escape sequences, file I/O, dynamic buffers, search and syntax highlighting. | 16 |
 | 5–7 | ★ **CS:APP** ch. 3 and the matching lectures | Machine-level programs: control, procedures, data, buffer overflows. Use [Compiler Explorer](https://godbolt.org/) to look at what your editor code compiles to. | 10 |
-| 8 | **CS:APP** ch. 6 *(skim)* and ch. 7 | Memory hierarchy and locality; linking, including 7.12 (position-independent code) and 7.13 (library interpositioning: build and run the book's examples). | 6 |
-| 9–10 | **CS:APP** ch. 9 and the matching lectures | Virtual memory and dynamic memory allocation. | 9 |
+| 8 | ★ **CS:APP** ch. 6 *(skim)* and ch. 7 | Memory hierarchy and locality; linking, including 7.12 (position-independent code) and 7.13 (library interpositioning: build and run the book's examples). | 6 |
+| 9–10 | ★ **CS:APP** ch. 9 and the matching lectures | Virtual memory and dynamic memory allocation. | 9 |
 | 10–12 | **Project:** CS:APP **Malloc Lab** | Your own `malloc`/`free`/`realloc`. The self-study handout may not include the full trace set; it's mirrored on GitHub. | 16 |
 | 13 | Buffer / review | — | — |
 

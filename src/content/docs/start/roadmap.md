@@ -30,8 +30,13 @@ description: The primary resources and the projects in each phase.
 - [ ] Learn Go with Tests: "Build an application"
 - [ ] Containers From Scratch (Liz Rice)
 - [ ] Linux containers in 500 lines of code
+- [ ] Terraform Get Started (Azure)
 - [ ] Kubernetes the Hard Way
 - [ ] Kubebuilder CronJob tutorial
-- [ ] CKA
+- [ ] Prometheus and OpenTelemetry getting-started tutorials
+- [ ] Argo CD or Flux getting-started tutorial
+- [ ] killer.sh simulator, sessions 1 and 2
+- [ ] CKA exam
+- [ ] 20+ SadServers scenarios
 
 **Going further (C):** Build Your Own Lisp, *Crafting Interpreters*. See [Phase 1](../../phases/01-c-and-the-machine/#going-further).

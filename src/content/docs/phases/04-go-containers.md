@@ -28,6 +28,10 @@ sidebar:
 - [ ] Containers From Scratch, rebuilt yourself
 - [ ] Linux containers in 500 lines of code
 
+## Where the material is dated
+
+See [Modern alternatives](../../reference/modern-alternatives/). For this phase: *The Go Programming Language* (2015) predates generics and modules; cgroups v1 → v2 in older container posts.
+
 ## Alternatives and companions
 
 | Resource | Notes |
@@ -35,4 +39,5 @@ sidebar:
 | *The Go Programming Language* (Donovan & Kernighan) | Excellent, but from 2015: no generics, no modules. |
 | [Go by Example](https://gobyexample.com/), [Effective Go](https://go.dev/doc/effective_go), [Go Diagnostics](https://go.dev/doc/diagnostics) | Reference. |
 | [iximiuz Labs](https://labs.iximiuz.com/) | Hands-on container playgrounds. |
+| *Container Security* (Liz Rice) | Namespaces, cgroups, images and isolation, from a security angle. |
 | Man pages: `namespaces(7)`, `cgroups(7)`, `capabilities(7)` | Primary sources. Read about cgroups v2 specifically in the [kernel docs](https://docs.kernel.org/admin-guide/cgroup-v2.html). |

@@ -9,7 +9,7 @@ A **sequenced reading, watching and doing list**, compiled from existing books, 
 
 ## Budget
 
-~6 h/week × 78 weeks ≈ 470 h, including 9 buffer weeks.
+~6 h/week × 78 weeks ≈ 470 h. On top of the review week inside most phases, there are 9 spare buffer weeks to spread wherever you need them; the month ranges on each phase page assume they're spread evenly.
 
 | # | Phase | Weeks | ~Hours |
 |---|---|---|---|

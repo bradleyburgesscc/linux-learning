@@ -24,7 +24,7 @@ Several of the best resources in this plan are a few years old. The fundamentals
 | In the material | Used today | Where to learn it |
 |---|---|---|
 | `gprof` (CS:APP ch. 5) | **`perf`**, **flame graphs**, **eBPF**/**bpftrace**. | [Brendan Gregg: perf](https://www.brendangregg.com/perf.html), [flame graphs](https://www.brendangregg.com/flamegraphs.html), [bpftrace one-liners](https://github.com/bpftrace/bpftrace/blob/master/docs/tutorial_one_liners.md) |
-| Valgrind for memory errors | Valgrind is still useful, but **AddressSanitizer** and **UndefinedBehaviorSanitizer** (`-fsanitize=address,undefined`) are faster and built into GCC and Clang. | [Clang AddressSanitizer docs](https://clang.llvm.org/docs/AddressSanitizer.html) |
+| Valgrind for memory errors (in many C tutorials) | Valgrind is still useful, but **AddressSanitizer** and **UndefinedBehaviorSanitizer** (`-fsanitize=address,undefined`) are faster and built into GCC and Clang. | [Clang AddressSanitizer docs](https://clang.llvm.org/docs/AddressSanitizer.html) |
 | `make` (CS:APP labs, small projects) | `make` is fine for small projects; larger C projects use **CMake** or Meson. The Pico SDK uses CMake. | [CMake tutorial](https://cmake.org/cmake/help/latest/guide/tutorial/index.html) |
 
 ## C and the machine

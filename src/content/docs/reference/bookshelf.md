@@ -19,7 +19,6 @@ The **Global Edition** of CS:APP 3e is fine for this plan. Its practice and home
 | [*Dive into Systems*](https://diveintosystems.org/) (Matthews, Newhall, Webb) | Free | 1 | Alternative to CS:APP |
 | [*Modern C*](https://gustedt.gitlabpages.inria.fr/modern-c/) (Gustedt) | Free (CC BY-NC) | 1 | Alternative |
 | *Effective C*, 2e (Seacord) | Paid | 1 | Optional |
-| *The C Programming Language* (Kernighan & Ritchie) | Paid | 1 | Optional |
 | [*Operating Systems: Three Easy Pieces*](https://pages.cs.wisc.edu/~remzi/OSTEP/) (Arpaci-Dusseau) | Free | 2 | Primary |
 | xv6 book (on the [MIT 6.1810](https://pdos.csail.mit.edu/6.1810/) site) | Free | 2 | Primary |
 | [*The Linux Kernel Module Programming Guide*](https://sysprog21.github.io/lkmpg/) | Free | 2 | Primary |
@@ -27,13 +26,13 @@ The **Global Edition** of CS:APP 3e is fine for this plan. Its practice and home
 | *Systems Performance*, 2e (Gregg) | Paid | 2, beyond | Optional |
 | *Computer Networking: A Top-Down Approach* (Kurose & Ross) | Paid | 3 | Primary |
 | [*Computer Networks: A Systems Approach*](https://book.systemsapproach.org/) (Peterson & Davie) | Free | 3 | Alternative |
-| [*Beej's Guide to Network Programming*](https://beej.us/guide/bgnet/) | Free | 3 | Primary |
-| [*High Performance Browser Networking*](https://hpbn.co/) (Grigorik) | Free | 3 | Selected chapters |
+| [*Beej's Guide to Network Programming*](https://beej.us/guide/bgnet/) | Free | 3 | Reference |
+| [*High Performance Browser Networking*](https://hpbn.co/) (Grigorik) | Free | 3 | Optional |
 | *TCP/IP Illustrated, Vol. 1*, 2e (Fall & Stevens) | Paid | 3 | Reference |
+| [*Build Your Own Redis*](https://build-your-own.org/redis/) (James Smith) | Free online | 3 | Project |
 | *Learning Go*, 2e (Bodner) | Paid | 4 | Primary |
 | *The Go Programming Language* (Donovan & Kernighan) | Paid | 4 | Alternative (2015: no generics or modules) |
-| [*Build Your Own Redis*](https://build-your-own.org/redis/) (James Smith) | Free online | 3 | Project |
-| [*Learn Go with Tests*](https://quii.gitbook.io/learn-go-with-tests) (Chris James) | Free | 4 | Primary |
+| [*Learn Go with Tests*](https://quii.gitbook.io/learn-go-with-tests) (Chris James) | Free | 4 | Project |
 | *Container Security* (Rice) | Paid | 4 | Optional |
 | *Terraform: Up & Running*, 3e (Brikman) | Paid | 5 | Selected chapters |
 | *Kubernetes: Up & Running*, 3e (Burns, Beda, Hightower, Evenson) | Paid | 5 | Selected chapters |
@@ -51,4 +50,4 @@ The **Global Edition** of CS:APP 3e is fine for this plan. Its practice and home
 | [*The Rust Programming Language*](https://doc.rust-lang.org/book/) | Free | Beyond | Primary |
 | [*Rust Atomics and Locks*](https://marabos.nl/atomics/) (Bos) | Free online | Beyond | — |
 | *Rust for Rustaceans* (Gjengset) | Paid | Beyond | — |
-| *Learning eBPF* (Rice) | Paid | Beyond | — |
+| *Learning eBPF* (Rice) | Paid | 5 (optional), beyond | — |

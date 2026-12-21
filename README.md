@@ -31,5 +31,5 @@ For progress that syncs across machines, change `- [ ]` to `- [x]` in the Markdo
 | `src/content/docs/phases/` | The main path, phases 0–6 |
 | `src/content/docs/tracks/` | Homelab, Azure and microcontroller resources |
 | `src/content/docs/beyond/` | After month 18 |
-| `src/content/docs/reference/` | Bookshelf, hardware list |
+| `src/content/docs/reference/` | Bookshelf, hardware list, modern alternatives |
 | `public/progress.js` | Checkbox persistence |
