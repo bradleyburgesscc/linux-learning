@@ -18,7 +18,7 @@ sidebar:
 | 3 | **CS:APP** ch. 11 and lectures; [Beej's Guide to Network Programming](https://beej.us/guide/bgnet/) | The sockets API. Use Beej as the reference. | 4 |
 | 3 | **Project:** the **TINY web server** (CS:APP 11.6) | Build it from the book and get it serving pages. | 4 |
 | 4–5 | ★ **Kurose & Ross** ch. 3 and lectures | Transport: UDP, TCP, flow and congestion control. | 6 |
-| 4–6 | **Project:** [Build Your Own Redis](https://build-your-own.org/redis/) | Non-blocking sockets and an event loop: how modern servers handle many connections. The code is C-style C++. | 12 |
+| 4–6 | **Project:** [Build Your Own Redis](https://build-your-own.org/redis/) | Non-blocking sockets and an event loop: how modern servers handle many connections. The code is C-style C++. It uses `poll` for brevity and explains why `epoll` is preferred in real projects; porting the loop to `epoll` is a natural extension. | 12 |
 | 6–7 | ★ **Kurose & Ross** ch. 4–5 and lectures | The network layer: IP, addressing, NAT, DHCP, routing, BGP. | 7 |
 | 7 | **Project:** [iximiuz: How container networking works](https://iximiuz.com/en/posts/container-networking-is-simple/) | Build Docker-style networking by hand with network namespaces, veth pairs, a bridge and NAT. Keep the [nftables wiki](https://wiki.nftables.org/) open. | 5 |
 | 8 | ★ **Kurose & Ross** ch. 6 and lectures | The link layer: Ethernet, ARP, switches. Ben Eater's "Networking tutorial" series ([eater.net](https://eater.net/)) covers the physical layer. | 4 |
