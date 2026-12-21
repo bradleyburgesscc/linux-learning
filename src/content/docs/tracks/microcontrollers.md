@@ -1,74 +1,37 @@
 ---
 title: Microcontrollers (Pico 2)
-description: A hobby track on the Raspberry Pi Pico 2 W, with milestones timed to reuse what the main path just taught you.
+description: Resources for the Raspberry Pi Pico 2 W (RP2350), in a suggested order. Hobby time, outside the 6 hours.
 sidebar:
   order: 3
 ---
 
-**Hobby time. Not part of the 6 hours.** Do it when you feel like it, and skip ahead or fall behind freely. The milestones are ordered so that each one **reuses what the main path just taught you**. A microcontroller is the clearest place to see what an OS normally hides: no virtual memory, no processes, no drivers except the ones you write.
+Hobby time, not part of the 6 hours. Topics are listed in a suggested order; the last column shows which main-path phase covers related concepts.
 
-## Why the Pico 2 W specifically
-
-- The **RP2350** has two **Arm Cortex-M33** cores *and* two **RISC-V (Hazard3)** cores. You choose which pair to boot. You can compile the same program for both and compare the disassembly.
-- The **W** variant adds Wi-Fi (CYW43439), which ties the board into the networking phase. It costs a little more than the plain Pico 2 and is worth it. Get the **WH** version if you don't want to solder headers.
-- **PIO**: programmable I/O state machines, unusual and fun.
-- Excellent official documentation: the datasheet is long but very readable.
-
-See the [hardware list](../../reference/hardware/) for the rest of the kit (Debug Probe, logic analyser, sensors).
-
-## Resources
+## Core references
 
 | Resource | Use |
 |---|---|
-| [Raspberry Pi microcontroller docs](https://www.raspberrypi.com/documentation/microcontrollers/) | Start here: getting started, Pico 2 W pinout, Debug Probe. |
-| [Pico C SDK docs](https://www.raspberrypi.com/documentation/pico-sdk/) | API reference. |
-| [pico-examples](https://github.com/raspberrypi/pico-examples) | Official examples for every peripheral. |
-| [RP2350 datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) | The real reference: register maps, boot process, PIO. |
-| *Making Embedded Systems*, 2nd ed. (Elecia White) | The best general book on embedded software design. |
-| Ben Eater's 6502 computer series ([YouTube](https://www.youtube.com/@BenEater)) | How a CPU, a bus and memory-mapped I/O work, on a breadboard. Great to watch even if you never build it. |
-| [The Embedded Rust Book](https://docs.rust-embedded.org/book/) and [Embassy](https://embassy.dev/) | For later (milestone 6). |
+| [Raspberry Pi microcontroller documentation](https://www.raspberrypi.com/documentation/microcontrollers/) | Getting started, pinouts, the Pico 2 W, the Debug Probe. |
+| [Pico C SDK: getting started](https://www.raspberrypi.com/documentation/microcontrollers/c_sdk.html) and [API docs](https://www.raspberrypi.com/documentation/pico-sdk/) | Toolchain setup and reference. |
+| [pico-examples](https://github.com/raspberrypi/pico-examples) | Official examples for each peripheral. Build with `PICO_BOARD=pico2_w`. |
+| [RP2350 datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) | Register-level reference: GPIO, timers, DMA, PIO, the boot process, Arm and RISC-V cores. |
+| *Making Embedded Systems*, 2e (Elecia White) | General embedded software design. |
 
-## Milestones
+## Suggested order
 
-### Milestone 1: Hello, hardware (alongside Phase 1, from about week 4)
+| Topic | Resource | Related phase |
+|---|---|---|
+| Toolchain, blink, serial output | SDK getting-started guide; pico-examples `blink` (the Pico 2 W LED is on the wireless chip, so use the `pico_w` blink example) and `hello_world` | 1 |
+| SWD debugging with gdb | [Debug Probe documentation](https://www.raspberrypi.com/documentation/microcontrollers/debug-probe.html) | 1 |
+| GPIO, PWM, ADC, I²C, SPI, UART | pico-examples, by peripheral; the RP2350 datasheet's peripheral chapters | 1 |
+| How buses and memory-mapped I/O work | Ben Eater's 6502 computer series ([eater.net](https://eater.net/), YouTube) | 1 |
+| Seeing protocols on the wire | [PulseView](https://sigrok.org/wiki/PulseView) (with a logic analyser) | 1 |
+| Startup code, linker scripts, the vector table | [From Zero to main()](https://interrupt.memfault.com/blog/zero-to-main-1) (Memfault Interrupt blog series) | 1 (CS:APP ch. 7) |
+| Interrupts, timers, multicore, DMA | pico-examples (`gpio`, `timer`, `multicore`, `dma` directories); the datasheet | 2 |
+| RISC-V on the RP2350 | pico-examples README (`PICO_PLATFORM=rp2350-riscv`) | 2 |
+| Wi-Fi, lwIP, MQTT | pico-examples `pico_w` directory | 3 |
+| PIO | pico-examples `pio` directory; the datasheet's PIO chapter | 4 |
+| An RTOS | [FreeRTOS documentation](https://www.freertos.org/) | 4 |
+| Embedded Rust | [The Embedded Rust Book](https://docs.rust-embedded.org/book/), [Embassy](https://embassy.dev/) (supports the RP2350) | Beyond |
 
-- [ ] Set up the SDK (the official VS Code extension, or CMake from the command line so you understand it). Blink the LED. On the **W**, the LED is wired through the Wi-Fi chip, so even blinking it teaches you something.
-- [ ] `printf` over USB serial and over UART (through the Debug Probe).
-- [ ] GPIO input: a button with debouncing. PWM: fade an LED.
-- [ ] **Debug over SWD** with the Debug Probe, OpenOCD and `gdb`: breakpoints, stepping, `x/` memory inspection on a real chip. Same gdb as the Bomb Lab.
-
-### Milestone 2: Read the datasheet, write the driver (end of Phase 1)
-
-- [ ] Wire up an I²C sensor (BME280) and an SSD1306 OLED.
-- [ ] **Write your own driver** for the sensor from its datasheet: register reads and writes, the compensation formulas. Use the SDK's I²C functions, but not a sensor library.
-- [ ] Watch the I²C bus with the logic analyser in PulseView, and decode the protocol. Seeing your bytes on a wire is a revelation.
-
-### Milestone 3: Interrupts, cores and bare metal (alongside Phase 2)
-
-- [ ] Hardware timers and GPIO **interrupts**. Compare them with Unix signals: what can you safely do inside a handler, and why?
-- [ ] **Both cores:** run work on core 1 and pass data through the inter-core FIFO, then with a spinlock-protected buffer. This is the Phase 2 concurrency material with no OS to help.
-- [ ] **DMA:** move data without the CPU.
-- [ ] **Bare-metal blink without the SDK:** your own linker script, vector table and startup code (copy `.data`, zero `.bss`, call `main`), poking GPIO registers directly. This reuses CS:APP ch. 7 (linking) directly. Use the SDK's boot files and the datasheet's boot chapter as references.
-- [ ] Build the same C program for the **Arm and RISC-V** cores and compare the disassembly.
-
-### Milestone 4: On the network (alongside Phase 3)
-
-- [ ] Pico 2 W on Wi-Fi with the SDK's lwIP integration. A TCP server and an HTTP endpoint serving sensor readings.
-- [ ] **MQTT** to a Mosquitto broker on the Pi 4. Readings flow Pico → Pi → (later) Prometheus and Grafana.
-- [ ] Capture the Pico's traffic on the Pi with `tcpdump` and recognise the handshake, DNS and so on.
-- [ ] Put it on the IoT VLAN, if you built one in the homelab.
-
-### Milestone 5: PIO and an RTOS (Phase 4 onward)
-
-- [ ] Write a **PIO program**: drive WS2812 (NeoPixel) LEDs, then invent your own tiny protocol.
-- [ ] **FreeRTOS** on the Pico: tasks, queues, priorities. Compare an RTOS scheduler with the Linux scheduler from OSTEP: what's different, and why?
-
-### Milestone 6: Embedded Rust (beyond month 18)
-
-- [ ] Redo milestones 1–4 with **Embassy** (async Rust on embedded). It's a lovely way to learn Rust. See [Beyond month 18](../../beyond/side-quests/).
-
-## Project ideas
-
-- A room sensor network (temperature, CO₂, humidity) feeding your homelab Grafana. Then alert on it with your Phase 5 SLO alerting.
-- A USB device: the Pico enumerating as a keyboard or MIDI controller (TinyUSB).
-- A tiny logic analyser or signal generator built on PIO.
+See the [hardware list](../../reference/hardware/).

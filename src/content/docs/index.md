@@ -1,28 +1,15 @@
 ---
 title: Down the Stack
-description: An 18-month, ~6 hours/week curriculum from C and the machine, through Linux and networking, to Go and platform engineering.
+description: A curated, sequenced list of existing resources for 18 months at ~6 hours/week, from C to Linux, networking, Go and platform engineering.
 ---
 
-A self-directed curriculum for a working software engineer who wants to:
+A **sequenced reading, watching and doing list**, compiled from existing books, courses, labs and tutorials. Nothing here is original teaching material. Each page tells you which resource to use, which parts of it, in what order, and roughly how long it takes.
 
-1. **Understand Linux all the way down**: processes, memory, filesystems, the kernel boundary.
-2. **Understand networking properly**: from Ethernet frames to Kubernetes Services.
-3. **Stop being intimidated by any language or concept**, by understanding the machine every language runs on.
-4. **Be ready to pivot into platform, infra or SRE work in about 18 months**, without closing the door on systems programming.
-5. **Have fun with microcontrollers** on the side.
-
-## The idea
-
-Most platform engineers learn from the top down: Kubernetes, Terraform, YAML. When something breaks below that layer, they're stuck. This curriculum goes the other way. It starts with **C and the machine**, then **the OS**, then **the network**, and only then **containers, Kubernetes and the cloud**. By the time you reach Kubernetes, there is nothing magic left: a container is namespaces plus cgroups plus an overlay filesystem, and a Service is some netfilter rules.
-
-That depth is what you're aiming for. But depth alone won't get you hired, so two practical threads run alongside the whole way:
-
-- **[Homelab track](tracks/homelab/):** your server and Pi 4 grow with each phase until they're a small, GitOps-managed platform.
-- **[Work track](tracks/work/):** a sequence of increasingly infra-flavoured asks at your day job (Azure and Azure DevOps), so you have real experience to point to.
+**Goals:** understand Linux and networking deeply, stop being intimidated by languages, and be ready for platform, infra or SRE roles in about 18 months, with microcontrollers as a hobby.
 
 ## Budget
 
-**~6 hours a week × 78 weeks ≈ 470 hours.** That isn't much, so the curriculum makes cuts: it picks chapters, not whole books; it has two or three hard projects per phase, not ten; and it marks optional material clearly. It includes **9 buffer weeks** for life, illness and rabbit holes.
+~6 h/week × 78 weeks ≈ 470 h, including 9 buffer weeks.
 
 | # | Phase | Weeks | ~Hours |
 |---|---|---|---|
@@ -30,16 +17,15 @@ That depth is what you're aiming for. But depth alone won't get you hired, so tw
 | 1 | [C and the machine](phases/01-c-and-the-machine/) | 13 | 78 |
 | 2 | [Linux and OS internals](phases/02-linux-os/) | 13 | 78 |
 | 3 | [Networking](phases/03-networking/) | 12 | 72 |
-| 4 | [Go and containers from scratch](phases/04-go-containers/) | 8 | 48 |
+| 4 | [Go and containers](phases/04-go-containers/) | 8 | 48 |
 | 5 | [Platform engineering](phases/05-platform/) | 16 | 96 |
-| 6 | [Capstone and the pivot](phases/06-capstone-pivot/) | 6 | 36 |
+| 6 | [Pivot preparation](phases/06-pivot-prep/) | 6 | 36 |
 | | Buffer | 9 | — |
-| | **Total** | **78** | **~414 + slack** |
 
-Microcontrollers ([Pico 2 track](tracks/microcontrollers/)) are **hobby time and not part of the 6 hours**. Each milestone is timed to reuse what the main path just taught you. [Beyond month 18](beyond/side-quests/) covers Rust, *Crafting Interpreters*, distributed systems and more.
+## Parallel tracks
 
-## Start
+- [Homelab](tracks/homelab/): resources for self-hosting and infrastructure on your own server and Pi 4.
+- [Azure](tracks/azure/): resources for the cloud and CI/CD you use at work.
+- [Microcontrollers (Pico 2)](tracks/microcontrollers/): hobby time, outside the 6 hours.
 
-1. Read [How to use this guide](start/how-to-use/) (10 minutes).
-2. Skim the [Roadmap](start/roadmap/).
-3. Do [Phase 0](phases/00-setup/).
+Also see [Beyond month 18](beyond/side-quests/), the [bookshelf](reference/bookshelf/) and the [hardware list](reference/hardware/).

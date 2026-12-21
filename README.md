@@ -1,8 +1,8 @@
 # Down the Stack
 
-An 18-month, ~6 hours/week self-study curriculum: **C and the machine → Linux and OS internals → networking → Go and containers → platform engineering**, with parallel homelab, work and microcontroller (Pico 2) tracks.
+A curated, sequenced list of **existing** books, courses, labs and tutorials for 18 months at ~6 hours/week: **C and the machine → Linux and OS internals → networking → Go and containers → platform engineering**, plus homelab, Azure and microcontroller (Pico 2) resource tracks.
 
-The curriculum is an [Astro Starlight](https://starlight.astro.build/) site. All content is Markdown in [`src/content/docs/`](src/content/docs/), so you can read it on GitHub directly.
+It's an [Astro Starlight](https://starlight.astro.build/) site. All content is Markdown in [`src/content/docs/`](src/content/docs/), so you can read it on GitHub directly.
 
 ## Run it locally
 
@@ -29,7 +29,7 @@ For progress that syncs across machines, change `- [ ]` to `- [x]` in the Markdo
 |---|---|
 | `src/content/docs/start/` | How to use the guide, roadmap |
 | `src/content/docs/phases/` | The main path, phases 0–6 |
-| `src/content/docs/tracks/` | Homelab, work, and microcontroller tracks |
+| `src/content/docs/tracks/` | Homelab, Azure and microcontroller resources |
 | `src/content/docs/beyond/` | After month 18 |
 | `src/content/docs/reference/` | Bookshelf, hardware list |
 | `public/progress.js` | Checkbox persistence |
