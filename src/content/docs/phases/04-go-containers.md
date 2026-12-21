@@ -1,8 +1,8 @@
 ---
-title: "Phase 3: Go and containers"
+title: "Phase 4: Go and containers"
 description: "One Go book as the spine, then containers from scratch."
 sidebar:
-  order: 3
+  order: 4
 ---
 
 **8 weeks · ~48 h · months 9–11**

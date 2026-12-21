@@ -28,4 +28,4 @@ A **sequenced reading, watching and doing list**, compiled from existing books, 
 - [Azure](tracks/azure/): resources for the cloud and CI/CD you use at work.
 - [Microcontrollers (Pico 2)](tracks/microcontrollers/): hobby time, outside the 6 hours.
 
-Also see [Beyond month 18](beyond/side-quests/), the [bookshelf](reference/bookshelf/) and the [hardware list](reference/hardware/).
+Also see [Beyond month 18](beyond/side-quests/), the [bookshelf](reference/bookshelf/), the [hardware list](reference/hardware/) and [Modern alternatives](reference/modern-alternatives/) (where the material shows older techniques).
