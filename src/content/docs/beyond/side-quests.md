@@ -10,6 +10,7 @@ Roughly in recommended order.
 | Topic | Resource | Use | ~h |
 |---|---|---|---|
 | Programming languages | ★ [*Crafting Interpreters*](https://craftinginterpreters.com/) (Nystrom, free online) | Part II (jlox, in Java), then Part III (clox, a bytecode VM with GC, in C). | 80–100 |
+| | [Build Your Own Lisp](https://buildyourownlisp.com/) (Holden, free online) | A smaller C language project: a Lisp interpreter. | 30–40 |
 | | *Writing An Interpreter In Go* (Ball) | Alternative to Part II, in Go. | 30 |
 | Rust | [The Rust Programming Language](https://doc.rust-lang.org/book/) and [Rustlings](https://github.com/rust-lang/rustlings) | All. | 40 |
 | | [*Rust Atomics and Locks*](https://marabos.nl/atomics/) (Bos, free online) | All. | 15 |
