@@ -1,0 +1,26 @@
+{
+  "name": "down-the-stack",
+  "version": "1.0.0",
+  "description": "An 18-month curriculum: C, Linux internals, networking, Go and platform engineering.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bradleyburgesscc/linux-learning.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bradleyburgesscc/linux-learning/issues"
+  },
+  "homepage": "https://github.com/bradleyburgesscc/linux-learning#readme",
+  "dependencies": {
+    "@astrojs/starlight": "^0.43.3",
+    "astro": "^7.5.2",
+    "sharp": "^0.35.6"
+  },
+  "type": "module",
+  "private": true
+}
