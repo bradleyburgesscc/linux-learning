@@ -33,3 +33,5 @@ For progress that syncs across machines, change `- [ ]` to `- [x]` in the Markdo
 | `src/content/docs/beyond/` | After month 18 |
 | `src/content/docs/reference/` | Bookshelf, hardware list, modern alternatives |
 | `public/progress.js` | Checkbox persistence |
+| `scripts/check-links.mjs` | Internal link checker (`npm run check-links` after a build) |
+| `CONTEXT.md` | Project context and decision log, for whoever picks this up next |
